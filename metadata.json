@@ -1,0 +1,6 @@
+{
+  "name": "House of Ramya — Ramya Boutique",
+  "description": "Custom Indian ethnic wear, hand maggam work, and precision computer embroidery boutique in Vidya Nagar, Guntur, Andhra Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
